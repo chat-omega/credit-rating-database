@@ -5,7 +5,7 @@ Consolidated credit rating dataset combining multiple sources:
 - **1,150,624 total observations** (credit rating data points)
 - **5,820 unique companies**
 - **5,003 companies with SEC CIK** (ready for 10-K downloads)
-- **Date range:** 1993-2017 (24 years)
+- **Date range:** 1993-2018 (25 years)
 
 ## Files
 
@@ -29,12 +29,12 @@ GVKEY-to-CIK mapping table (48,517 mappings) from farr R package.
 
 ## Data Sources
 
-| Source | Observations | Companies | Date Range |
+| Source | Observations | Companies | Date Range | 2018 Data |
 |--------|-------------|-----------|------------|
-| Compustat | 1,139,866 | 4,106 | 1993-2017 |
-| Kaggle | 7,805 | 1,377 | 2010-2016 |
-| file_22 | 1,833 | 593 | 2005-2016 |
-| Bloomberg Bonds | 467 | 86 | 1999-2018 |
+| Compustat | 1,139,866 | 4,106 | 1993-2018 |
+| Kaggle | 7,805 | 1,377 | 2010-2016 | - |
+| file_22 | 1,833 | 593 | 2005-2016 | - |
+| Bloomberg Bonds | 467 | 86 | 1999-2018 | ✓ 45 obs |
 
 ## Rating Distribution (Top 15)
 
